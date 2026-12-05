@@ -37,7 +37,7 @@ function render(): void {
 
   // Task list
   const visible = filter === "all" ? tasks : filterByStatus(tasks, filter);
-  listEl.innerHTML = "";
+  listEl.innerHTML = ""; 
   for (const task of visible) {
     const li = document.createElement("li");
     li.className = `task ${task.status}`;
